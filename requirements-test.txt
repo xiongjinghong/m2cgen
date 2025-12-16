@@ -8,7 +8,7 @@ scipy==1.7.3; python_version <= "3.7"
 Cython==0.29.32; sys_platform == 'darwin' and platform_machine == 'arm64'
 
 # Supported models
-scikit-learn==1.0.2
+scikit-learn==1.6.1
 xgboost==1.6.2
 lightgbm==3.3.2
 statsmodels==0.13.2
